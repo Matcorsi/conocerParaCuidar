@@ -177,7 +177,7 @@ export default function Layout() {
               subtitle="Proximamente"
               imageUrl="images/cerro-venado-tandil.jpg"
               imageAlt="Sierras de Tandil"
-              href="#"
+              href="/sierras"
               index={2} />
 
           </div>

@@ -1,0 +1,23 @@
+import caminantes from '../../public/images/caminantes.jpg';
+import granja from '../../public/images/granja-los-pibes.jpg'
+import murcielago from '../../public/images/murcielago.jpg'
+import pastizal from '../../public/images/pastizal.jpg'
+import pinos from '../../public/images/pinos.jpg'
+import roquedal from '../../public/images/roquedal.jpg'
+import serpiente from '../../public/images/yarara-suelo.jpg'
+import sierra from '../../public/images/sierra.jpg'
+import yarara from '../../public/images/yarara.jpg'
+import zarigueya from '../../public/images/zarigueya.jpg'
+
+export const fotos = {
+  caminantes,
+  granja,
+  murcielago,
+  pastizal,
+  pinos,
+  roquedal,
+  serpiente,
+  sierra,
+  yarara,
+  zarigueya,
+}

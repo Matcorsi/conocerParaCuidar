@@ -1,5 +1,5 @@
-
 @import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Bree+Serif&family=Figtree:wght@400;500;600;700&display=swap');
 
 @tailwind base;
 @tailwind components;
@@ -9,15 +9,15 @@
   /* Deep Blues */
   --color-depth-blue: #0A4B6E;
   --color-water-blue: #1A5F7A;
-  
+
   /* Lake Greens */
   --color-lake-green: #2D7A5F;
   --color-reed-green: #4A9B7F;
-  
+
   /* Sandy Beiges */
   --color-sand: #D4C5B0;
   --color-beach: #E8DCC8;
-  
+
   /* Accent */
   --color-sunset: #F4A460;
 }
@@ -26,14 +26,14 @@
   html {
     scroll-behavior: smooth;
   }
-  
+
   body {
     font-family: 'Inter', sans-serif;
     color: var(--color-depth-blue);
     background-color: #FAFAF9;
     overflow-x: hidden;
   }
-  
+
   h1, h2, h3, h4, h5, h6 {
     font-family: 'Playfair Display', serif;
   }
