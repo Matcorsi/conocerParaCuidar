@@ -8,8 +8,9 @@ import serpiente from '../../public/images/yarara-suelo.jpg'
 import sierra from '../../public/images/sierra.jpg'
 import yarara from '../../public/images/yarara.jpg'
 import zarigueya from '../../public/images/zarigueya.jpg'
-
+import sierras from '../../public/images/sierras2.jpg'
 export const fotos = {
+  sierras,
   caminantes,
   granja,
   murcielago,

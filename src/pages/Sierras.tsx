@@ -18,36 +18,114 @@ import { TrailNav } from '../components/TrailNav'
 import { YararaPhoto } from '../components/YararaPhoto'
 import { fotos } from '../components/fotos'
 
-type Props = Partial<typeof args>
 
-export default function SierrasDeTandil(props: Props) {
-  const { titulo, destacado, bajada } = { ...args, ...props }
+export default function SierrasDeTandil() {
   return (
     <div className="min-h-screen w-full bg-[#FAFAF9] font-[family-name:var(--sierra-body)] text-[var(--sierra-ink)] [--sierra-body:'Figtree',system-ui,sans-serif] [--sierra-deep:#23443c] [--sierra-display:'Bree_Serif',Georgia,serif] [--sierra-ink:#1d2620] [--sierra-leaf:#2c5218] [--sierra-lichen:#cbd4a8] [--sierra-olive:#3b4037] [--sierra-sky:#86b5aa] [--sierra-slope:#527a70] [--sierra-yellow:#efdd0a]">
       {/* Portada */}
-      <header className="relative overflow-hidden bg-[var(--sierra-sky)]">
-        <div className="lg:min-h-[780px]">
-          <div className="relative z-10 px-6 pb-10 pt-12 sm:px-10 lg:flex lg:min-h-[660px] lg:w-[56%] lg:flex-col lg:justify-center lg:py-14 lg:pl-16 lg:pr-0">
-            <p className="font-[family-name:var(--sierra-display)] font-normal text-lg">Conocer para Cuidar</p>
-            <h1 className="mt-6 font-[family-name:var(--sierra-display)] font-normal text-[2.1rem] leading-[1.05] sm:text-6xl xl:text-[5.25rem]">
-              <span className="block max-w-[12ch]">{titulo}</span>
-              <Band className="mt-3 bg-[var(--sierra-ink)] text-white">{destacado}</Band>
+      <header className="relative isolate flex min-h-[85svh] w-full overflow-hidden bg-[var(--sierra-deep)] lg:min-h-screen">
+
+        {/* Fotografía principal */}
+        <img
+          src={fotos.sierras}
+          alt="Paisaje natural de las Sierras de Tandil"
+          fetchPriority="high"
+          className="absolute inset-0 -z-30 h-full w-full object-cover object-center"
+        />
+
+        {/* Tratamiento cinematográfico */}
+        <div className="absolute inset-0 -z-20 bg-black/30" />
+
+        {/* Contenido principal */}
+        <div className="relative z-10 mx-auto flex w-full max-w-[1440px] flex-1 flex-col px-6 pb-36 pt-8 sm:px-10 sm:pb-40 sm:pt-10 lg:px-20 lg:pb-44">
+
+          {/* ENCABEZADO / IDENTIDAD */}
+          <div className="flex items-center">
+
+            <div className="flex items-center gap-3 sm:gap-4">
+
+              {/* Logo */}
+              <div className="flex h-12 w-12 shrink-0 items-center justify-center overflow-hidden rounded-full border border-white/40 bg-white p-1 shadow-lg sm:h-16 sm:w-16">
+                <img
+                  src="/images/icon.png"
+                  alt="Logo de Conocer para Cuidar"
+                  className="h-full w-full object-contain"
+                />
+              </div>
+
+              {/* Nombre del proyecto */}
+              <div className="flex flex-col gap-0.5">
+                <span className="font-sans text-base font-semibold tracking-wide text-white sm:text-xl">
+                  Conocer para Cuidar
+                </span>
+
+                <span className="text-[9px] font-medium uppercase tracking-[0.2em] text-white/70 sm:text-[10px]">
+                  Naturaleza · Educación · Conservación
+                </span>
+              </div>
+
+            </div>
+
+          </div>
+
+          {/* PRESENTACIÓN */}
+          <div className="my-auto flex w-full max-w-3xl flex-col items-start pt-16 sm:pt-20 lg:pt-24">
+
+            {/* Etiqueta editorial */}
+            <div className="mb-6 flex items-center gap-3">
+              <span className="h-px w-8 bg-[#B6D1B9]" />
+
+              <span className="text-[10px] font-semibold uppercase tracking-[0.25em] text-[#D5E4D6] sm:text-xs">
+                Guía de naturaleza · Tandil
+              </span>
+            </div>
+
+            {/* Título principal */}
+            <h1 className="max-w-3xl font-[family-name:var(--sierra-display)]
+              leading-[0.95] tracking-tight text-white drop-shadow-xl">
+
+              <span className="block text-5xl font-medium
+                sm:text-6xl md:text-7xl">
+                Descubrí las
+              </span>
+
+              <span className="mt-2 block text-6xl font-bold
+                text-[#D0DFCC] sm:text-7xl md:text-8xl lg:text-[104px]">
+                SIERRAS DE TANDIL
+              </span>
+
             </h1>
-            <p className="mt-8 max-w-sm text-xl font-medium leading-relaxed">{bajada}</p>
+
+            {/* Separador */}
+            <div className="my-7 h-[2px] w-14 bg-[#B6D1B9] sm:my-9 sm:w-20" />
+
+            {/* Descripción */}
+            <p className="max-w-xl text-base font-semibold leading-relaxed text-white/90 drop-shadow-md sm:text-lg md:text-xl">
+              Conocé sus paisajes, descubrí su biodiversidad
+              y aprendé por qué es importante proteger este
+              entorno natural.
+            </p>
+
           </div>
-          <div className="lg:absolute lg:inset-y-0 lg:right-0 lg:w-[54%] lg:[clip-path:polygon(24%_0,100%_0,100%_100%,0_100%)]">
-            <img
-              src={fotos.caminantes}
-              alt="Grupo de caminantes en un sendero de las sierras de Tandil"
-              className="h-72 w-full object-cover object-left sm:h-96 lg:h-full"
-            />
-          </div>
+
+          {/* Indicador de desplazamiento */}
+          <a
+            href="#origen"
+            aria-label="Descubrir las sierras"
+            className="mt-12 flex flex-col items-center gap-2 self-center text-sm font-semibold tracking-widest text-white/90 transition-transform hover:translate-y-2"
+          >
+            DESCUBRÍ MÁS
+            <span className="text-3xl">↓</span>
+          </a>
+
         </div>
+
+        {/* Silueta de las sierras */}
         <svg
           viewBox="0 0 1440 200"
           preserveAspectRatio="none"
           aria-hidden="true"
-          className="absolute inset-x-0 -bottom-px z-10 h-24 w-full lg:h-56"
+          className="absolute inset-x-0 bottom-0 z-10 h-20 w-full sm:h-28 lg:h-36"
         >
           <path
             fill="var(--sierra-slope)"
@@ -62,7 +140,9 @@ export default function SierrasDeTandil(props: Props) {
             d="M0 168 L120 146 L210 158 L340 122 L430 140 L560 170 L720 154 L860 178 L1040 150 L1140 162 L1290 128 L1440 160 V200 H0Z"
           />
         </svg>
+
       </header>
+
 
       <div className="lg:grid lg:grid-cols-[15rem_minmax(0,1fr)]">
         <TrailNav stops={paradas} />
@@ -437,12 +517,6 @@ export default function SierrasDeTandil(props: Props) {
       </footer>
     </div>
   )
-}
-
-export const args = {
-  titulo: 'Si salís a caminar por las',
-  destacado: 'Sierras de Tandil',
-  bajada: 'Tenés que saber todo lo qué vas a encontrar en el camino y cómo cuidarlo.',
 }
 
 export const argTypes = {
