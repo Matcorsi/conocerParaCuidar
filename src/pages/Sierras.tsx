@@ -33,8 +33,11 @@ export default function SierrasDeTandil() {
           className="absolute inset-0 -z-30 h-full w-full object-cover object-center"
         />
 
-        {/* Tratamiento cinematográfico */}
-        <div className="absolute inset-0 -z-20 bg-black/30" />
+        {/* Oscurecimiento general */}
+        <div className="absolute inset-0 -z-20 bg-black/20" />
+
+        {/* Gradiente inferior */}
+        <div className="absolute inset-0 -z-20 bg-gradient-to-t from-black/80 via-black/20 to-transparent" />
 
         {/* Contenido principal */}
         <div className="relative z-10 mx-auto flex w-full max-w-[1440px] flex-1 flex-col px-6 pb-36 pt-8 sm:px-10 sm:pb-40 sm:pt-10 lg:px-20 lg:pb-44">
@@ -165,7 +168,8 @@ export default function SierrasDeTandil() {
                 </p>
                 <p className="mt-8 max-w-xl text-lg leading-relaxed text-white/90">
                   Nuestras sierras pertenecen al sistema de <strong>Tandilia</strong>, de origen
-                  precámbrico. Esto las convierte en el sistema serrano más antiguo del país.
+                  precámbrico. Esto las convierte en el sistema serrano más antiguo del país. Estas formaciones rocosas
+                  existes mucho antes que la aparicion de los dinosaurios en el planeta tierra.
                 </p>
                 <p className="mt-4 max-w-xl text-lg font-semibold leading-relaxed">
                   Por eso necesitamos que las conozcas: así nos ayudás a cuidarlas.
@@ -186,7 +190,7 @@ export default function SierrasDeTandil() {
             <div className="grid gap-8 pt-6 md:grid-cols-2 md:items-center md:gap-12">
               <div>
                 <h2 className="font-[family-name:var(--sierra-display)] font-normal text-5xl leading-[1.05] text-[var(--color-depth-blue)] md:text-6xl xl:text-7xl">
-                  Acá no había <Band className="mt-1 bg-[var(--sierra-leaf)] text-white">árboles</Band>
+                  ACÁ NO HABÍA <Band className="mt-1 bg-[var(--sierra-leaf)] text-white">ÁRBOLES</Band>
                 </h2>
                 <p className="mt-6 text-lg leading-relaxed text-gray-700">
                   Nuestra región originalmente no contaba con árboles. Cualquier árbol que veas en
@@ -203,7 +207,7 @@ export default function SierrasDeTandil() {
             </div>
 
             <h3 className="mt-24 font-[family-name:var(--sierra-display)] font-normal text-3xl text-[var(--color-depth-blue)] md:text-5xl">
-              Lo que sí había, de la roca al llano
+              LO QUE SÍ HABÍA, <Band className="mt-1 bg-[var(--sierra-leaf)] text-white"> DE LA ROCA AL LLANO</Band>
             </h3>
             <div className="mt-8 grid gap-10 md:grid-cols-2 md:gap-12">
               <Print
@@ -230,7 +234,7 @@ export default function SierrasDeTandil() {
           <section id="plantas" className="scroll-mt-16 bg-[var(--sierra-lichen)] lg:scroll-mt-0">
             <div className="px-6 py-14 sm:px-10 lg:px-16 lg:py-20">
               <h2 className="font-[family-name:var(--sierra-display)] font-normal text-5xl leading-[1.05] md:text-7xl">
-                Plantas <Band>nativas</Band>
+                PLANTAS <Band>NATIVAS</Band>
               </h2>
               <p className="mt-5 max-w-xl text-lg leading-relaxed">
                 Algunas de las especies de nuestra región. Conservarlas es fundamental para mantener
@@ -266,8 +270,8 @@ export default function SierrasDeTandil() {
 
             <RidgeDivider from="var(--sierra-lichen)" to="var(--color-sunset)" />
             <div className="bg-[var(--color-sunset)] px-6 py-12 sm:px-10 lg:px-16 lg:py-16">
-              <h3 className="font-[family-name:var(--sierra-display)] font-normal text-3xl md:text-4xl">
-                Si las querés <Band>proteger</Band>
+              <h3 className="font-[family-name:var(--sierra-display)] font-normal text-4xl md:text-5xl">
+                SI LAS QUERÉS <Band>PROTEGER</Band>
               </h3>
               <ul className="mt-8">
                 {cuidados.map(({ icon: Icon, texto }) => (
@@ -291,7 +295,7 @@ export default function SierrasDeTandil() {
           >
             <Contours className="-right-64 top-10 h-[64rem] w-[64rem] text-white/10" />
             <h2 className="relative font-[family-name:var(--sierra-display)] font-normal text-5xl leading-[1.05] md:text-7xl">
-              Fauna <Band className="bg-[var(--sierra-lichen)] text-[var(--sierra-ink)]">nativa</Band>
+              FAUNA <Band className="bg-[var(--sierra-lichen)] text-[var(--sierra-ink)]">NATIVA</Band>
             </h2>
             <p className="relative mt-6 max-w-xl text-lg leading-relaxed text-white/85">
               Con un poco de suerte y silencio, tal vez nos encontremos con ellos.
@@ -451,7 +455,7 @@ export default function SierrasDeTandil() {
               humano.
             </p>
             <p className="mt-4 max-w-2xl font-[family-name:var(--sierra-display)] font-normal text-2xl leading-snug md:text-3xl">
-              Cuidemos y entendamos a la fauna que nos rodea.
+              CUIDEMOS Y ENTENDAMOS A LA FAUNA QUE NOS RODEA
             </p>
           </section>
           <RidgeDivider from="#FAFAF9" to="var(--color-depth-blue)" flip />
@@ -466,11 +470,11 @@ export default function SierrasDeTandil() {
               <img
                 src={fotos.granja}
                 alt="Granja Los Pibes, centro de rescate de fauna silvestre"
-                className="h-48 w-48 shrink-0 rounded-full bg-white object-contain p-7 lg:h-60 lg:w-60 lg:p-9"
+                className="h-40 w-40 shrink-0 rounded-full bg-white object-contain p-7 lg:h-60 lg:w-60 lg:p-9"
               />
               <div className="min-w-0">
                 <h2 className="font-[family-name:var(--sierra-display)] font-normal text-4xl leading-tight md:text-5xl">
-                  Conociendo aprendemos a cuidar para conservar
+                  CONOCER PARA CUIDAR Y CONSERVAR.
                 </h2>
                 <p className="mt-5 max-w-xl text-lg leading-relaxed text-white/85">
                   Esta guía es una iniciativa de Granja Los Pibes. Para conocer más sobre nuestra
